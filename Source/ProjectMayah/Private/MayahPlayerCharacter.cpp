@@ -3,7 +3,6 @@
 #include "Components/CapsuleComponent.h"
 #include "Components/InputComponent.h"
 #include "GameFramework/InputSettings.h"
-#include "HeadMountedDisplayFunctionLibrary.h"
 #include "Kismet/GameplayStatics.h"
 #include "Engine/World.h"
 #include "Net/UnrealNetwork.h"
@@ -192,7 +191,27 @@ void AMayahPlayerCharacter::ReduceFear(float FearAmount)
     }
 }
 
-void AMayahPlayerCharacter::TakeDamage(float DamageAmount)
+float AMayahPlayerCharacter::TakeDamage(float DamageAmount, const FDamageEvent& DamageEvent, AController* EventInstigator, AActor* DamageCauser)
+{
+    if (!bIsAlive) return 0.0f;
+
+    float ActualDamage = Super::TakeDamage(DamageAmount, DamageEvent, EventInstigator, DamageCauser);
+    
+    Health = FMath::Clamp(Health - ActualDamage, 0.0f, MaxHealth);
+    
+    if (Health <= 0.0f)
+    {
+        bIsAlive = false;
+        MulticastPlayerDeath();
+    }
+
+    // Taking damage increases fear
+    AddFear(ActualDamage * 0.01f); // 1% fear per damage point
+    
+    return ActualDamage;
+}
+
+void AMayahPlayerCharacter::TakeDamageSimple(float DamageAmount)
 {
     if (!bIsAlive) return;
 

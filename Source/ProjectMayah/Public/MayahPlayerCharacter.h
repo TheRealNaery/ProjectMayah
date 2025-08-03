@@ -94,8 +94,10 @@ public:
     bool IsFlashlightOn() const { return bFlashlightOn; }
 
     // Health system
+    virtual float TakeDamage(float DamageAmount, const FDamageEvent& DamageEvent, AController* EventInstigator, AActor* DamageCauser) override;
+    
     UFUNCTION(BlueprintCallable, Category = "Mayah|Health")
-    void TakeDamage(float DamageAmount);
+    void TakeDamageSimple(float DamageAmount);
 
     UFUNCTION(BlueprintCallable, Category = "Mayah|Health")
     void Heal(float HealAmount);

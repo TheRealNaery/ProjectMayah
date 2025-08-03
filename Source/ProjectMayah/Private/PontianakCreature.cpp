@@ -308,7 +308,7 @@ void APontianakCreature::DealDamageToPlayer(AActor* Player)
 {
     if (AMayahPlayerCharacter* MayahPlayer = Cast<AMayahPlayerCharacter>(Player))
     {
-        MayahPlayer->TakeDamage(AttackDamage);
+        MayahPlayer->TakeDamageSimple(AttackDamage);
         UE_LOG(LogTemp, Warning, TEXT("Pontianak dealt %.1f damage to player"), AttackDamage);
     }
 }

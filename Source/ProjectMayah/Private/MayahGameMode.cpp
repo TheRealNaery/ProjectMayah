@@ -24,6 +24,25 @@ void AMayahGameMode::BeginPlay()
     Super::BeginPlay();
     
     UE_LOG(LogTemp, Warning, TEXT("Mayah Game Mode Started - Episode 1: The Pontianak's Cry"));
+    
+    // Apply lighting fixes for better visibility
+    ApplyLightingFixes();
+}
+
+void AMayahGameMode::ApplyLightingFixes()
+{
+    if (GEngine && GEngine->GameViewport)
+    {
+        // Apply console commands for better lighting
+        GEngine->Exec(GetWorld(), TEXT("r.DefaultFeature.AutoExposure 0"));
+        GEngine->Exec(GetWorld(), TEXT("r.Exposure.Bias 5.0"));
+        GEngine->Exec(GetWorld(), TEXT("r.EyeAdaptation.MinBrightness 0.1"));
+        GEngine->Exec(GetWorld(), TEXT("r.EyeAdaptation.MaxBrightness 10.0"));
+        GEngine->Exec(GetWorld(), TEXT("r.Lumen.GlobalIllumination.SkyLightLeaking 1"));
+        GEngine->Exec(GetWorld(), TEXT("r.SkyLight.RealTimeReflectionCapture 1"));
+        
+        UE_LOG(LogTemp, Warning, TEXT("Applied lighting fixes for better visibility"));
+    }
 }
 
 void AMayahGameMode::PostLogin(APlayerController* NewPlayer)

@@ -72,4 +72,7 @@ private:
     // Internal tracking
     int32 PlayersAlive = 0;
     float LastFearUpdate = 0.0f;
+    
+    // Lighting management
+    void ApplyLightingFixes();
 };
