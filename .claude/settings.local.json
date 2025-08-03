@@ -9,7 +9,16 @@
       "Bash(git --version)",
       "Bash(git init:*)",
       "Bash(git config:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(\"C:/Program Files/Epic Games/UE_5.4/Engine/Binaries/DotNET/UnrealBuildTool/UnrealBuildTool.exe\" ProjectMayah Win64 Development -project=\"C:/WorkSpace/MayahV2/ProjectMayah.uproject\")",
+      "Bash(rmdir:*)",
+      "Bash(rm:*)",
+      "Bash(\"C:/Program Files/Epic Games/UE_5.4/Engine/Binaries/DotNET/UnrealBuildTool/UnrealBuildTool.exe\" ProjectMayahEditor Win64 Development -project=\"C:/WorkSpace/MayahV2/ProjectMayah.uproject\")",
+      "Bash(\"C:\\Program Files\\Epic Games\\UE_5.4\\Engine\\Build\\BatchFiles\\Build.bat\" ProjectMayahEditor Win64 Development -Project=\"C:\\WorkSpace\\MayahV2\\ProjectMayah.uproject\" -WaitMutex -FromMsBuild)",
+      "Bash(\"C:\\Program Files\\Epic Games\\UE_5.4\\Engine\\Build\\BatchFiles\\Build.bat\" ProjectMayahEditor Win64 Development -Project=\"C:\\WorkSpace\\MayahV2\\ProjectMayah.uproject\" -WaitMutex -FromMsBuild -architecture=x64)",
+      "Bash(\"C:\\Program Files\\Epic Games\\UE_5.4\\Engine\\Binaries\\DotNET\\UnrealBuildTool\\UnrealBuildTool.exe\" ProjectMayahEditor Win64 Development -project=\"C:\\WorkSpace\\MayahV2\\ProjectMayah.uproject\")"
     ],
     "deny": []
   }

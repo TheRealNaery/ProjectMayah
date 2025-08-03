@@ -302,12 +302,36 @@ See `/Documentation/` for:
 - **Cultural authenticity guidelines** for folklore representation
 - **Horror atmosphere system** design details
 
+## Development Workflow
+
+For optimal development experience using **Visual Studio 2022 + Claude Code CLI**, see:
+📖 **[DEVELOPMENT_WORKFLOW.md](DEVELOPMENT_WORKFLOW.md)** - Complete guide for integrated AI-assisted development
+
+### Quick Setup:
+1. Open `ProjectMayah.sln` in Visual Studio 2022
+2. Press `Ctrl + `` to open integrated terminal
+3. Run `claude-code` in the terminal
+4. Start developing with AI assistance directly in VS!
+
+## Git Repository
+
+Repository is initialized and ready:
+📖 **[GIT_SETUP.md](GIT_SETUP.md)** - Git configuration and workflow guide
+
+### Quick Commands:
+```bash
+git status                    # Check changes
+git add .                     # Stage all changes  
+git commit -m "Description"   # Commit changes
+```
+
 ## Contributing
 
 1. Follow Epic Games C++ coding standards
 2. Consult cultural documentation before modifying folklore elements
 3. Test multiplayer functionality with 2+ players
 4. Maintain fear level balance for sustained tension
+5. Use integrated VS + Claude Code workflow for development
 
 ## License
 
