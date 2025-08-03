@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(ls:*)",
+      "Bash(\"C:/Program Files/Epic Games/UE_5.4/Engine/Binaries/Win64/UnrealEditor.exe\" -NewProject -ProjectName=\"ProjectMayah\" -ProjectPath=\"C:/WorkSpace/MayahV2\" -TemplateName=\"FirstPerson\" -Language=\"C++\")",
+      "Bash(mkdir:*)",
+      "Bash(\"C:/Program Files/Epic Games/UE_5.4/Engine/Binaries/DotNET/UnrealBuildTool/UnrealBuildTool.exe\" -ProjectFiles -project=\"C:/WorkSpace/MayahV2/ProjectMayah.uproject\" -game -rocket -progress)",
+      "Bash(git --version)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": []
+  }
+}

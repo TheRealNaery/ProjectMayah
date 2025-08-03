@@ -1,0 +1,118 @@
+# Project Mayah Documentation Metadata Schema
+# This schema defines the required and optional metadata fields for all documentation files
+
+metadata_fields:
+  required:
+    title:
+      type: string
+      description: "Clear, descriptive title of the document"
+      example: "Pontianak Enemy Design"
+    
+    category:
+      type: string
+      description: "Primary classification of the document"
+      allowed_values:
+        - vision
+        - game_design
+        - creature_design
+        - level_design
+        - technical_design
+        - art_direction
+        - audio_design
+        - narrative_design
+        - cultural_reference
+        - production
+    
+    tags:
+      type: array
+      description: "Searchable keywords for AI tool navigation"
+      min_items: 3
+      examples:
+        - malaysian_folklore
+        - enemy_ai
+        - horror_mechanic
+        - multiplayer_system
+        - ue5_blueprint
+    
+    implementation_status:
+      type: string
+      description: "Current development state"
+      allowed_values:
+        - concept
+        - design_complete
+        - prototyping
+        - in_development
+        - testing
+        - complete
+        - deprecated
+
+  optional:
+    cultural_consultant:
+      type: string
+      description: "Name of cultural expert who reviewed this content"
+      example: "Dr. Ahmad Rahman"
+    
+    dependencies:
+      type: array
+      description: "Other systems or documents this depends on"
+      examples:
+        - ai_behavior_system
+        - animation_controller
+        - network_replication
+    
+    ue5_blueprints:
+      type: array
+      description: "Related Unreal Engine blueprint names"
+      examples:
+        - BP_Pontianak
+        - BPI_HorrorCreature
+        - BP_GameMode_Coop
+    
+    performance_impact:
+      type: string
+      description: "Expected performance considerations"
+      allowed_values:
+        - minimal
+        - moderate
+        - significant
+        - critical
+    
+    multiplayer_considerations:
+      type: boolean
+      description: "Whether this feature requires special multiplayer handling"
+    
+    last_updated:
+      type: date
+      description: "Last modification date (auto-generated)"
+    
+    author:
+      type: string
+      description: "Primary author of the document"
+    
+    reviewers:
+      type: array
+      description: "Team members who have reviewed this document"
+
+# Example frontmatter
+example_frontmatter: |
+  ---
+  title: "Pontianak Enemy Design"
+  category: "creature_design"
+  tags: ["malaysian_folklore", "enemy_ai", "horror_mechanic", "vampire_spirit"]
+  implementation_status: "prototyping"
+  cultural_consultant: "Dr. Ahmad Rahman"
+  dependencies: ["ai_behavior_system", "animation_controller", "particle_system"]
+  ue5_blueprints: ["BP_Pontianak", "BPI_HorrorCreature", "BP_PontianakAIController"]
+  performance_impact: "moderate"
+  multiplayer_considerations: true
+  author: "Jane Smith"
+  reviewers: ["John Doe", "Ahmad Hassan"]
+  ---
+
+# Validation rules
+validation:
+  - All required fields must be present
+  - Tags must be lowercase with underscores
+  - Category must match allowed values exactly
+  - UE5 blueprint names must follow naming conventions
+  - Cultural content must have cultural_consultant if category is creature_design or cultural_reference

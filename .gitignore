@@ -1,0 +1,89 @@
+# Unreal Engine files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.tmp
+*.temp
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio temporary files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Unreal Engine cache and generated files
+.vscode/
+.idea/
+
+# Starter Content (large files)
+Content/StarterContent/
+
+# Packages (if any)
+*.uasset
+!Content/**/*.uasset
+
+# Keep important config files but ignore user-specific ones
+!Config/DefaultEngine.ini
+!Config/DefaultGame.ini
+!Config/DefaultInput.ini
+
+# Keep source code
+!Source/
+!*.h
+!*.cpp
+!*.cs
+
+# Keep documentation
+!Documentation/
+!*.md
+!*.txt
+!*.yml
+!*.yaml
+
+# Keep project files
+!*.uproject
+!*.target.cs
+!*.build.cs

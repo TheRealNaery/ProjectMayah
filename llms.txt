@@ -1,0 +1,62 @@
+# Project Mayah
+
+Malaysian folklore horror co-op game in Unreal Engine 5.4
+
+## Overview
+1-4 player cooperative horror experience set in haunted Malaysian secondary school. Players survive encounters with traditional supernatural entities while uncovering dark secrets through 6 episodes.
+
+## Key Features
+- Authentic Malaysian folklore (Pontianak, Penanggalan, Pocong, Hantu Raya, Bakhtak, Pelesit)
+- Cooperative gameplay mechanics requiring teamwork
+- Cultural education through gameplay
+- Atmospheric horror without cheap jump scares
+- Realistic Malaysian school setting
+
+## Tech Stack
+- Unreal Engine 5.4
+- C++ (Epic standards)
+- Blueprint visual scripting
+- Steam multiplayer
+- Lumen lighting system
+
+## Core Mechanics
+1. Investigation & exploration
+2. Stealth & evasion
+3. Puzzle solving
+4. Resource management
+5. Cooperative rituals
+
+## Development Priorities
+1. Cultural authenticity
+2. Multiplayer stability
+3. Atmospheric immersion
+4. Performance optimization
+5. Educational value
+
+## File Structure
+/Source - C++ code
+/Content - Game assets
+/Documentation - Design docs
+/Build - Automation scripts
+/Config - UE5 configuration
+
+## Current Phase
+Pre-production moving to Production Phase 1
+Focus: Core mechanics and Episode 1 implementation
+
+## Team Size
+Small indie team (specifics TBD)
+
+## Timeline
+21 months total development
+Currently: Month 3 of pre-production
+
+## Platform
+PC (Steam) first
+Console versions planned
+
+## Unique Aspects
+- First major Malaysian folklore horror game
+- Educational cultural elements
+- Cooperative horror focus
+- Authentic language integration (English primary, Malay secondary)
